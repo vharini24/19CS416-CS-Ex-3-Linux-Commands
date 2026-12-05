@@ -70,18 +70,84 @@ To install and configure Oracle VirtualBox, install Kali Linux, and execute basi
 
 ## Part E – Executing Basic Linux Commands
 
-The following Linux commands were executed in the Kali Linux terminal.
+The following basic Linux commands were executed in the Kali Linux terminal.
+
+### Commands and Their Purpose
 
 | Command | Purpose |
 |---|---|
 | `pwd` | Display the current directory |
 | `ls` | Display files and folders |
 | `cd` | Change the directory |
-| `mkdir
+| `mkdir` | Create a new directory |
+| `rmdir` | Remove a directory |
+| `touch` | Create a file |
+| `cp` | Copy a file |
+| `mv` | Move a file |
+| `rm` | Delete a file |
+| `clear` | Clear the terminal screen |
+| `date` | Display the current date and time |
+| `whoami` | Display the username |
 
-## Output
+### Example – Execution of Linux Commands
+
+```bash
+# Clear the terminal screen
+clear
+
+# Display the current directory
+pwd
+
+# List files and folders
+ls
+
+# Create a new directory
+mkdir cloudlab
+
+# Change the directory
+cd cloudlab
+
+# Create a new file
+touch sample.txt
+
+# Display files
+ls
+
+# Copy a file
+cp sample.txt copy.txt
+
+# Rename a file
+mv copy.txt renamed.txt
+
+# Display files
+ls
+
+# Delete files
+rm renamed.txt
+rm sample.txt
+
+# Go back to the parent directory
+cd ..
+
+# Remove the empty directory
+rmdir cloudlab
+
+# Display current date and time
+date
+
+# Display the current username
+whoami
+```
+
+### Output
 
 <img width="779" height="325" alt="cloud_security_exp3" src="https://github.com/user-attachments/assets/a0127bb6-f5e2-4cd9-9839-7287ae0a0698" />
+
+### Result
+
+Thus, Oracle VirtualBox was installed and configured successfully. Kali Linux was installed in the virtual machine, and all the basic Linux commands (`pwd`, `ls`, `cd`, `mkdir`, `rmdir`, `touch`, `cp`, `mv`, `rm`, `clear`, `date`, and `whoami`) were executed successfully.
+
+
 
 
 
